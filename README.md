@@ -101,7 +101,6 @@ Tool failures are recorded in the trace with `error: True` so they are visible i
 raya-agent/
 ├── app.py              # Streamlit UI — chat + trace panel
 ├── agent.py            # Agent loop (plan → act → observe)
-├── tool_schemas.py     # Tool descriptions passed to the Groq API
 ├── tools/
 │   ├── __init__.py
 │   ├── zakat_calculator.py   # Pure computation
